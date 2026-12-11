@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="t">
+  <title id="t">A screen guessed from pixels on the left, resolved to real design system components on the right</title>
+  <defs>
+    <g id="layout">
+      <rect class="b" x="28" y="28" width="90" height="604" rx="14"/>
+      <rect class="b" x="138" y="28" width="330" height="70" rx="12"/>
+      <rect class="b" x="482" y="28" width="90" height="70" rx="12"/>
+      <rect class="b" x="138" y="118" width="434" height="64" rx="12"/>
+      <rect class="b" x="138" y="202" width="134" height="150" rx="12"/>
+      <rect class="b" x="288" y="202" width="134" height="150" rx="12"/>
+      <rect class="b" x="438" y="202" width="134" height="150" rx="12"/>
+      <rect class="b" x="138" y="372" width="330" height="64" rx="12"/>
+      <rect class="b" x="482" y="372" width="90" height="64" rx="12"/>
+      <rect class="b" x="138" y="456" width="434" height="176" rx="12"/>
+    </g>
+  </defs>
+  <style>
+    .guess use { fill: rgba(255, 90, 54, 0.1); stroke: #ff5a36; stroke-width: 3; stroke-dasharray: 10 8; }
+    .real use { fill: rgba(91, 91, 255, 0.12); stroke: #5b5bff; stroke-width: 3; }
+    .lbl { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 22px; font-weight: 600; }
+    .guess .lbl { fill: #d03a18; }
+    .real .lbl { fill: #3d3dd6; }
+    .cap { font-family: "Helvetica Neue", Arial, sans-serif; font-size: 30px; font-weight: 600; fill: #faf9f4; }
+    .cap-sub { fill: rgba(250, 249, 244, 0.55); font-weight: 500; }
+  </style>
+
+  <rect width="1600" height="1000" fill="#0b0b0f"/>
+
+  <text class="cap" x="110" y="128">Before <tspan class="cap-sub">· guessed from pixels</tspan></text>
+  <text class="cap" x="890" y="128">After <tspan class="cap-sub">· resolved to real code</tspan></text>
+
+  <g class="guess" transform="translate(110 170)">
+    <rect width="600" height="660" rx="28" fill="#faf9f4"/>
+    <use href="#layout"/>
+    <text class="lbl" x="152" y="70">Tab bar?</text>
+    <text class="lbl" x="152" y="158">Some input?</text>
+    <text class="lbl" x="152" y="242">Card?</text>
+    <text class="lbl" x="302" y="242">Card?</text>
+    <text class="lbl" x="452" y="242">Card?</text>
+    <text class="lbl" x="152" y="412">Pills?</text>
+    <text class="lbl" x="152" y="496">Custom table?</text>
+  </g>
+
+  <g transform="translate(720 0)">
+    <rect x="32" y="452" width="96" height="40" rx="20" fill="#ff5a36"/>
+    <text x="80" y="479" text-anchor="middle" font-family="Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="700" fill="#0b0b0f">MCP</text>
+    <path d="M14 530 H136" stroke="rgba(250,249,244,0.7)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M124 516 L144 530 L124 544" fill="none" stroke="rgba(250,249,244,0.7)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g class="real" transform="translate(890 170)">
+    <rect width="600" height="660" rx="28" fill="#faf9f4"/>
+    <use href="#layout"/>
+    <text class="lbl" x="152" y="70">Tabs</text>
+    <text class="lbl" x="152" y="158">Search</text>
+    <text class="lbl" x="152" y="242">Metric card</text>
+    <text class="lbl" x="302" y="242">Metric card</text>
+    <text class="lbl" x="452" y="242">Metric card</text>
+    <text class="lbl" x="152" y="412">Chips</text>
+    <text class="lbl" x="152" y="496">Data table</text>
+  </g>
+</svg>

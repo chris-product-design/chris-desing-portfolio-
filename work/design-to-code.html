@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design-to-Code: From Guessing at Pixels to Real Components · Chris Gnanadurai</title>
+<meta name="description" content="How I led a design and front-end organization from screenshot-driven handoff to an AI-first workflow where every design component resolves to its real implementation through MCP.">
+<link rel="icon" type="image/png" href="../assets/images/profile/fav.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="../index.html" aria-label="Christopher Gnanadurai home">
+      <span class="brand-mark"><img src="../assets/images/profile/fav.png" alt=""></span>
+      <span class="brand-name">
+        <span class="brand-name-primary">Christopher Gnanadurai</span>
+        <span class="brand-name-role">Director of Product Design</span>
+      </span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary">
+      <a href="../index.html#work" class="is-active">Work</a>
+      <a href="../index.html#leadership">Leadership</a>
+      <a href="../index.html#experience">Experience</a>
+      <a href="../index.html#about">About</a>
+    </nav>
+    <a class="btn-talk" href="../index.html#contact">Let's talk</a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span class="nav-toggle-bars"><span></span><span></span><span></span></span>
+    </button>
+  </div>
+  <nav class="mobile-nav" aria-label="Mobile">
+    <a href="../index.html#work">Work</a>
+    <a href="../index.html#leadership">Leadership</a>
+    <a href="../index.html#experience">Experience</a>
+    <a href="../index.html#about">About</a>
+  </nav>
+</header>
+
+<article>
+    <header class="case-hero d2c-hero">
+      <div class="wrap d2c-hero-grid">
+        <div>
+          <a class="back-link" href="../index.html#work">
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Back to Projects
+          </a>
+          <div class="case-tags-row">
+            <div class="case-tags"><span class="case-tag">AI</span><span class="case-tag">Featured</span><span class="case-tag">2026</span></div>
+          </div>
+          <h2 id="cs-d2c-title">From guessing at pixels to resolving real code</h2>
+          <p class="lede">How I led a design and front-end organization from screenshot-driven handoff to an AI-first workflow, where every design component resolves to its real implementation through MCP.</p>
+          <dl class="d2c-facts">
+            <div><dt>My role</dt><dd>Director of Product Design</dd></div>
+            <div><dt>Domain</dt><dd>Enterprise B2B SaaS</dd></div>
+            <div><dt>Team</dt><dd>UX design and UI engineering</dd></div>
+            <div><dt>Status</dt><dd>Live in production</dd></div>
+          </dl>
+        </div>
+
+        <div class="d2c-demo" data-d2c-demo data-mode="guess">
+          <div class="d2c-switch" role="group" aria-label="Compare workflows">
+            <button type="button" data-d2c-set="guess" aria-pressed="true" data-note="An AI assistant or developer looks at the screen and guesses what each part is. Names get invented. Styles get rebuilt by hand.">Before: a screenshot</button>
+            <button type="button" data-d2c-set="real" aria-pressed="false" data-note="The same screen, read from the design link. Each part resolves to a real design system component with its real properties.">After: connected</button>
+          </div>
+          <p class="d2c-demo-note" data-d2c-note aria-live="polite">An AI assistant or developer looks at the screen and guesses what each part is. Names get invented. Styles get rebuilt by hand.</p>
+          <div class="d2c-screen" aria-hidden="true">
+            <div class="d2c-part d2c-nav"><span class="d2c-tag"><span class="g">Sidebar?</span><span class="r">Navigation</span></span></div>
+            <div class="d2c-main">
+              <div class="d2c-row d2c-row--split">
+                <div class="d2c-part"><span class="d2c-tag"><span class="g">Tab bar?</span><span class="r">Tabs</span></span></div>
+                <div class="d2c-part"><span class="d2c-tag"><span class="g">Button?</span><span class="r">Assistant</span></span></div>
+              </div>
+              <div class="d2c-part"><span class="d2c-tag"><span class="g">Some input?</span><span class="r">Search</span></span></div>
+              <div class="d2c-row d2c-row--three">
+                <div class="d2c-part"><span class="d2c-tag"><span class="g">Card?</span><span class="r">Metric card</span></span><span class="d2c-big">205</span><span class="d2c-bar"></span></div>
+                <div class="d2c-part"><span class="d2c-tag"><span class="g">Card?</span><span class="r">Metric card</span></span><span class="d2c-big">48</span><span class="d2c-bar"></span></div>
+                <div class="d2c-part"><span class="d2c-tag"><span class="g">Card?</span><span class="r">Metric card</span></span><span class="d2c-big">12</span><span class="d2c-bar"></span></div>
+              </div>
+              <div class="d2c-row d2c-row--split">
+                <div class="d2c-part"><span class="d2c-tag"><span class="g">Pills?</span><span class="r">Chips</span></span></div>
+                <div class="d2c-part"><span class="d2c-tag"><span class="g">Label?</span><span class="r">Badge</span></span></div>
+              </div>
+              <div class="d2c-part d2c-table"><span class="d2c-tag"><span class="g">Custom table?</span><span class="r">Data table</span></span><span class="d2c-bar d2c-bar--full"></span><span class="d2c-bar d2c-bar--full"></span><span class="d2c-bar"></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="article d2c">
+      <div class="d2c-stats" aria-label="Results at a glance">
+        <div><strong>59</strong><span>components cataloged with exact, current APIs</span></div>
+        <div><strong>56</strong><span>design categories linked directly to real code</span></div>
+        <div><strong>98%</strong><span>of 1,586 published design nodes mapped to source</span></div>
+        <div><strong>0</strong><span>setup steps for each new application</span></div>
+      </div>
+
+      <nav class="d2c-toc" aria-label="On this page">
+        <a href="#cs-d2c-challenge">The challenge</a>
+        <a href="#cs-d2c-vision">The vision</a>
+        <a href="#cs-d2c-strategy">The strategy</a>
+        <a href="#cs-d2c-transformation">The transformation</a>
+        <a href="#cs-d2c-impact">The impact</a>
+        <a href="#cs-d2c-learnings">Key learnings</a>
+      </nav>
+
+      <!-- 01 -->
+      <p class="d2c-num">01 · The challenge</p>
+      <h3 id="cs-d2c-challenge">Every feature started with a guess</h3>
+      <p>Our design system and our front-end code described the same components, but nothing connected them. People and AI tools filled the gap by guessing.</p>
+      <ol class="d2c-steps" aria-label="The traditional workflow">
+        <li>A designer ships Figma screens.</li>
+        <li>A developer or AI assistant guesses each component from a screenshot.</li>
+        <li>They search the codebase for the real one.</li>
+        <li>They rebuild it by hand.</li>
+        <li class="loop">The same work repeats on the next feature.</li>
+      </ol>
+      <div class="d2c-grid">
+        <div><h4>Slower delivery</h4><p>Component identification was redone on every feature.</p></div>
+        <div><h4>Uneven quality</h4><p>Nothing stopped a deprecated component from being picked over the current one.</p></div>
+        <div><h4>Slow onboarding</h4><p>New developers and new AI tools needed conventions explained again.</p></div>
+        <div><h4>Higher AI cost</h4><p>Each guess-and-search cycle spent tokens and engineering time.</p></div>
+      </div>
+
+      <!-- 02 -->
+      <p class="d2c-num">02 · The vision</p>
+      <h3 id="cs-d2c-vision">I reframed the problem from better handoff to a shared language</h3>
+      <blockquote>Design and code should speak the same language.</blockquote>
+      <p>The organization saw symptoms. I named the cause underneath them, which changed what we set out to build.</p>
+      <div class="d2c-pairs">
+        <div class="d2c-pair"><div class="from"><small>What people said</small>“AI-generated UI code is unreliable.”</div><div><small>The root cause I named</small>Design and code had no shared reference, so every feature re-derived the mapping from scratch.</div></div>
+        <div class="d2c-pair"><div class="from"><small>What people said</small>“We need better handoff specs.”</div><div><small>The root cause I named</small>Specs describe components. Nothing resolved a design component to its real implementation.</div></div>
+      </div>
+
+      <!-- 03 -->
+      <p class="d2c-num">03 · The strategy</p>
+      <h3 id="cs-d2c-strategy">Four bets that kept adoption cost near zero</h3>
+      <p>Each choice traded ambition for trust and reach. What we chose not to build mattered as much as what we shipped.</p>
+      <div class="d2c-pairs d2c-pairs--bets">
+        <div class="d2c-pair"><div class="from"><small>We chose</small><strong>Keep designers in Figma</strong></div><div><small>Instead of</small>Moving design into code or a new tool. No change to the design workflow meant nothing to adopt.</div></div>
+        <div class="d2c-pair"><div class="from"><small>We chose</small><strong>Ship inside the design system package</strong></div><div><small>Instead of</small>Building a separate handoff platform. Every app inherits it on install, with any AI assistant.</div></div>
+        <div class="d2c-pair"><div class="from"><small>We chose</small><strong>Exact links first, with a catalog fallback</strong></div><div><small>Instead of</small>Fuzzy matching. Correctness mattered more than coverage in the first release.</div></div>
+        <div class="d2c-pair"><div class="from"><small>We chose</small><strong>Automate structure only</strong></div><div><small>Instead of</small>Claiming end-to-end feature generation. Being clear about limits earned engineering’s trust.</div></div>
+      </div>
+
+      <div class="d2c-who">
+        <div class="me">
+          <h4>What I led</h4>
+          <ul>
+            <li>Set the vision and the one-line north star.</li>
+            <li>Reframed the problem from handoff quality to a missing shared reference.</li>
+            <li>Made the strategic bets and defended what we would not build.</li>
+            <li>Brought UX design and UI engineering into a single effort.</li>
+            <li>Set the quality bar: verify every mapping, report coverage honestly.</li>
+            <li>Took the work to a company-wide audience to build support.</li>
+          </ul>
+        </div>
+        <div class="team">
+          <h4>What the team built</h4>
+          <ul>
+            <li><strong>Senior UX Designer:</strong> linked the design library to code and ran the coverage audit.</li>
+            <li><strong>Staff Frontend Developer:</strong> built the generated catalog and agent instructions, and presented the work company-wide.</li>
+            <li><strong>UI Engineering Manager:</strong> packaged and released it inside the design system, and guided rollout to product teams.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 04 -->
+      <p class="d2c-num">04 · The transformation</p>
+      <h3 id="cs-d2c-transformation">Hand an AI agent a design link and it returns the real component</h3>
+      <p>The agent reads the design through MCP, the open protocol that lets AI tools read from systems like Figma. Then one of two paths leads to the same result.</p>
+
+      <div class="d2c-flowbox" data-d2c-flow>
+        <div class="d2c-flowctl">
+          <div class="d2c-switch d2c-switch--light" role="group" aria-label="Choose a path">
+            <button type="button" data-d2c-path="linked" aria-pressed="true">Component is linked</button>
+            <button type="button" data-d2c-path="lookup" aria-pressed="false">Not linked yet</button>
+          </div>
+          <button type="button" class="d2c-play" data-d2c-play>
+            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg>
+            Play the flow
+          </button>
+        </div>
+        <ol class="d2c-flow">
+          <li data-step="0"><b>Designer ships Figma screens</b>Same design workflow as today</li>
+          <li data-step="1"><b>AI agent opens the Figma link</b>A link read through MCP, not a screenshot</li>
+          <li data-step="2"><b>Agent instructions</b>Ship in the design system package: what to check, in order</li>
+          <li class="ask" data-step="3"><b>Linked in Code Connect?</b></li>
+          <li class="fork" data-step="4">
+            <div data-branch="lookup"><small>No</small><b>Component catalog</b>Looked up by name, built from real code</div>
+            <div data-branch="linked"><small>Yes</small><b>Figma Code Connect</b>The real component, directly</div>
+          </li>
+          <li data-step="5"><b>Real design system component</b>Real selector, real props. Never invented.</li>
+          <li class="eng" data-step="6"><b>Developer wires data, logic and tests</b>Still engineering work, as it should be</li>
+        </ol>
+      </div>
+
+      <div class="d2c-grid d2c-grid--three">
+        <div><h4>Code Connect</h4><p>Each design component links to its real implementation, inside Figma. It removes the codebase search.</p></div>
+        <div><h4>Component catalog</h4><p>A reference generated from the code itself, so it cannot go stale. It removes guessed or outdated properties.</p></div>
+        <div><h4>Agent instructions</h4><p>Rules that ship with the package. Any AI assistant learns them on install, with no onboarding.</p></div>
+      </div>
+
+      <div class="d2c-pairs">
+        <div class="d2c-pair"><div class="from"><small>Before, on a real dashboard screen</small>Code guessed from pixels, with invented component names and hand-rolled styles. None of it came from the design system.</div><div><small>After, on the same screen</small><mark>Nine real design system components</mark>, each with its real selector and properties. No guessing and no codebase search.</div></div>
+      </div>
+
+      <details>
+        <summary>What it automates, and what it leaves to engineers</summary>
+        <ul>
+          <li><strong>Automated:</strong> picking the correct component, getting its exact current properties, and carrying over static design values such as labels and layout.</li>
+          <li><strong>Still engineering:</strong> live APIs and data, business logic and validation, state and error handling, testing and review.</li>
+        </ul>
+      </details>
+      <details>
+        <summary>The pivot: when the tooling could not be trusted</summary>
+        <p>The lookup that reports which design nodes are linked returned inconsistent results during our build. I had the team verify every mapping against source by hand and report three states: mapped, uncertain and unmapped. We treat the reported coverage as a floor.</p>
+      </details>
+
+      <!-- 05 -->
+      <p class="d2c-num">05 · The impact</p>
+      <h3 id="cs-d2c-impact">UI development went from weeks to hours</h3>
+      <p>With real components resolved up front, teams spend less on AI, less time in testing, and far less time rebuilding UI by hand.</p>
+      <div class="d2c-stats">
+        <div><strong>Weeks → hours</strong><span>UI development time</span></div>
+        <div><strong>70%</strong><span>less UX acceptance testing time</span></div>
+        <div><strong>40%</strong><span>lower AI token consumption</span></div>
+      </div>
+
+      <div class="d2c-card">
+        <h4>Before and after, with the old workflow set to 100</h4>
+        <div class="d2c-bars" role="img" aria-label="AI token consumption fell from 100 to 60. UX acceptance testing time fell from 100 to 30.">
+          <span>AI tokens, before</span><i class="was" style="width:100%"></i><b>100</b>
+          <span>AI tokens, after</span><i class="now" style="width:60%"></i><b>60</b>
+          <span class="gap"></span>
+          <span>UX testing time, before</span><i class="was" style="width:100%"></i><b>100</b>
+          <span>UX testing time, after</span><i class="now" style="width:30%"></i><b>30</b>
+        </div>
+      </div>
+
+      <h4 class="d2c-sub">Faster delivery</h4>
+      <div class="d2c-grid d2c-grid--three">
+        <div><h4>Less rebuilding</h4><p>Developers start from correct structure and spend their time on data and logic.</p></div>
+        <div><h4>Faster screens and prototypes</h4><p>The connection sped up both Figma screen creation and HTML creation.</p></div>
+        <div><h4>Fewer testing cycles</h4><p>Bugs found in UX acceptance testing dropped sharply, so screens pass sooner.</p></div>
+      </div>
+
+      <h4 class="d2c-sub">Higher design quality and reuse</h4>
+      <div class="d2c-grid d2c-grid--three">
+        <div><h4>Consistency across modules</h4><p>Every module draws on the same current components, so the product looks and behaves as one.</p></div>
+        <div><h4>Reuse over one-offs</h4><p>Teams reuse cataloged components instead of rebuilding look-alikes.</p></div>
+        <div><h4>Accurate by construction</h4><p>Component properties come from real code, not from memory or guesswork.</p></div>
+      </div>
+
+      <h4 class="d2c-sub">Coverage, the number design and engineering both track</h4>
+      <div class="d2c-card">
+        <p class="d2c-card-title">1,586 published design nodes, audited against source</p>
+        <div class="d2c-stack" role="img" aria-label="1,554 mapped, 20 uncertain, 12 unmapped"><i class="m"></i><i class="u"></i><i class="n"></i></div>
+        <div class="d2c-legend">
+          <span style="--c:var(--color-indigo)"><b>1,554</b> mapped</span>
+          <span style="--c:var(--color-coral)"><b>20</b> uncertain</span>
+          <span style="--c:rgba(11,11,15,0.35)"><b>12</b> unmapped</span>
+        </div>
+        <p class="d2c-fine">The audit covers 1,487 foundations such as icons and logos, 97 components and 2 templates. The unmapped items are complex composites, and they sit on the backlog.</p>
+      </div>
+
+      <h4 class="d2c-sub">What stays behind</h4>
+      <div class="d2c-grid">
+        <div><h4>A shared language</h4><p>Design and engineering reference the same component, by the same name.</p></div>
+        <div><h4>Scale by default</h4><p>Each new application gets the capability when it installs the design system.</p></div>
+        <div><h4>Day-one productivity</h4><p>New developers and new AI tools start from correct, current components.</p></div>
+        <div><h4>A health metric</h4><p>Coverage is a repeatable measure of design system maturity.</p></div>
+      </div>
+
+      <!-- 06 -->
+      <p class="d2c-num">06 · Key learnings</p>
+      <h3 id="cs-d2c-learnings">What I would do differently, and what comes next</h3>
+      <div class="d2c-grid d2c-grid--three">
+        <div><h4>Instrument from day one</h4><p>We measured the gains after rollout. I would build measurement into the workflow from the start, so every result has a clean baseline.</p></div>
+        <div><h4>Validate, not only connect</h4><p>We confirm the right component is used, but not that every value stays on-token. Benchmarking a peer team’s approach showed that drift detection belongs in the first release.</p></div>
+        <div><h4>Automate the audit sooner</h4><p>Our coverage audit was manual. An automated check would keep the number current as the system evolves.</p></div>
+      </div>
+      <ol class="d2c-next">
+        <li>Token drift checks that flag off-system values</li>
+        <li>Confidence-scored matching for unlinked components</li>
+        <li>A one-click context bundle for developers</li>
+        <li>Closing coverage gaps and automating the audit</li>
+      </ol>
+
+      <p class="d2c-close">I lead by naming the real problem, making a few deliberate bets, and building the system that lets design and engineering move as one team.</p>
+
+      <div class="article-end-cta">
+        <a class="btn-back-projects" href="../index.html#work">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Back to Projects
+        </a>
+      </div>
+    </div>
+
+</article>
+
+<nav class="next-case" aria-label="Case study navigation">
+  <a class="next-case-inner" href="ai-disruption-workshop.html">
+    <div>
+      <span class="next-case-label">Next case study</span>
+      <p class="next-case-title">Uncovering AI Strategies for Disruption Management</p>
+    </div>
+    <span class="next-case-arrow" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </span>
+  </a>
+</nav>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-top">
+      <div>
+        <p class="footer-headline">Let's build something<br>worth shipping.</p>
+        <a class="footer-cta" href="mailto:christopher.gnanadurai@gmail.com">
+          Get in touch
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+      <div class="footer-socials">
+        <a href="mailto:christopher.gnanadurai@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/christopher1212" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 D. Christopher Gnanadurai</p>
+      <p>Director of Product Design · Based in India</p>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>
